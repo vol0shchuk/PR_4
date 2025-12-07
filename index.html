@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Geolocation API</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+</head>
+<body>
+
+<h2>Моє місцезнаходження</h2>
+
+<button id="getBtn">Get location</button>
+<button id="watchBtn">Watch position</button>
+<button id="clearBtn">Stop tracking</button>
+
+<p id="location"></p>
+<p id="accuracy"></p>
+<p id="distance"></p>
+
+<h3>Пункт призначення</h3>
+Latitude: <input type="text" id="destLat">
+Longitude: <input type="text" id="destLon">
+<button id="goToPoint">Go to point</button>
+
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
